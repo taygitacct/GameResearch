@@ -1,0 +1,29 @@
+﻿[
+    {
+        "original_url":  "https://blz-contentstack-images.akamaized.net/v3/assets/blt3452e3b114fab0cd/blt3cf6e8ee08043683/69a648bc163d10e515723cf1/WOW_MidnightLaunch_Masthead_Static.jpg",
+        "local_path":  "assets/afb2b674e836-WOW_MidnightLaunch_Masthead_Static.jpg",
+        "sha256":  "afb2b674e8368c5d0437980d4a846e418c20495368bb4e7a0e5fa44cc528ef5a",
+        "bytes":  84106,
+        "content_type":  "image/jpeg",
+        "source_markdown":  "art-direction-and-visual-references.md",
+        "downloaded_at":  "2026-12-17T01:28:07-04:00"
+    },
+    {
+        "original_url":  "https://blz-contentstack-images.akamaized.net/v3/assets/blt3452e3b114fab0cd/bltecb94c367119455a/5ee79631d217327180733e77/4YSZQMC616V61457032235002.jpg",
+        "local_path":  "assets/14fb91838ec6-4YSZQMC616V61457032235002.jpg",
+        "sha256":  "14fb91838ec69cc389341f39b9136579bae303ef0ad0e50dd1124bbb96c5677c",
+        "bytes":  101213,
+        "content_type":  "image/jpeg",
+        "source_markdown":  "art-direction-and-visual-references.md",
+        "downloaded_at":  "2026-12-17T01:28:08-04:00"
+    },
+    {
+        "original_url":  "https://blz-contentstack-images.akamaized.net/v3/assets/blt3452e3b114fab0cd/bltc4d521bd78d2e181/6351cce05e1b6d519cb60ba9/Evoker_Card.jpg",
+        "local_path":  "assets/0a57b3cea2bf-Evoker_Card.jpg",
+        "sha256":  "0a57b3cea2bff2672f8de5a922b788e1bb8a58d39785945d1be8daed506dd626",
+        "bytes":  77232,
+        "content_type":  "image/jpeg",
+        "source_markdown":  "art-direction-and-visual-references.md",
+        "downloaded_at":  "2026-12-17T01:28:08-04:00"
+    }
+]

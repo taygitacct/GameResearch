@@ -1,0 +1,23 @@
+﻿{
+    "value":  [
+                  {
+                      "original_url":  "https://media.rockstargames.com/rockstargames/img/global/news/upload/actual_1368203681.jpg",
+                      "local_path":  "assets/a0d643bb053f-actual_1368203681.jpg",
+                      "sha256":  "a0d643bb053f041a1679a5103d004607ebb9be11f750c9c31586826bbbe0d600",
+                      "bytes":  154458,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "sources.md",
+                      "downloaded_at":  "2026-12-17T01:14:37-04:00"
+                  },
+                  {
+                      "original_url":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+                      "local_path":  "assets/e14eb2fe8ae6-ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg",
+                      "sha256":  "e14eb2fe8ae67b49ca76fc5c7b38b9d98b17fccc673fb549dfec6e0cbdec62b5",
+                      "bytes":  548675,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:37-04:00"
+                  }
+              ],
+    "Count":  2
+}

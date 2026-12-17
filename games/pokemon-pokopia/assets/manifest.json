@@ -1,0 +1,32 @@
+﻿{
+    "value":  [
+                  {
+                      "original_url":  "https://pokopia.pokemon.com/assets/en-us/pages/explore/3_landscape.jpg",
+                      "local_path":  "assets/a6f713b3a3ef-3_landscape.jpg",
+                      "sha256":  "a6f713b3a3ef3158453c10ab8d3343c0b24b2838205e96083bca8cd742e2fec8",
+                      "bytes":  113520,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:45-04:00"
+                  },
+                  {
+                      "original_url":  "https://pokopia.pokemon.com/assets/en-us/pages/explore/5_dittogirl.jpg",
+                      "local_path":  "assets/ad812efe016f-5_dittogirl.jpg",
+                      "sha256":  "ad812efe016fe470163c5d478e8c00a04c7612dcad2f21bc97012e1bfeb95571",
+                      "bytes":  48058,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:45-04:00"
+                  },
+                  {
+                      "original_url":  "https://pokopia.pokemon.com/assets/en-us/pages/explore/4_ditto.jpg",
+                      "local_path":  "assets/88f19819e786-4_ditto.jpg",
+                      "sha256":  "88f19819e7861786b5017ffed6ddc150e20b8ec0190b57fcf952fab4259031cb",
+                      "bytes":  37237,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:45-04:00"
+                  }
+              ],
+    "Count":  3
+}

@@ -1,0 +1,68 @@
+﻿{
+    "value":  [
+                  {
+                      "original_url":  "https://www.cyberpunk.net/build/images/cyberpunk/character/character-panam@1x-b51d31a7.png",
+                      "local_path":  "assets/ce603d3616e2-character-panam@1x-b51d31a7.png",
+                      "sha256":  "ce603d3616e29394ba7efaa059c2afefbf53f2ff682b2f8a20bcbbda9f27cc61",
+                      "bytes":  117913,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:35-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.cyberpunk.net/build/images/cyberpunk/character/character-adam@1x-8209f103.png",
+                      "local_path":  "assets/227d45609317-character-adam@1x-8209f103.png",
+                      "sha256":  "227d45609317a55d0050cbb115f5f8e6336a9bdbfae1bd448fe90bc5cde2336e",
+                      "bytes":  228680,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:35-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.cyberpunk.net/build/images/cyberpunk/character/character-johnny@1x-3a4afbd5.png",
+                      "local_path":  "assets/be2f0f33c06c-character-johnny@1x-3a4afbd5.png",
+                      "sha256":  "be2f0f33c06c4fd609c631fe8b2f40af36e8adc6abadd263256d9e0e794fa5c6",
+                      "bytes":  131222,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:35-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.cyberpunk.net/build/images/cyberpunk/character/character-v@1x-f8c0f6ef.png",
+                      "local_path":  "assets/f0f79e6f30a1-character-v@1x-f8c0f6ef.png",
+                      "sha256":  "f0f79e6f30a1fb27956ab156399a0d3d8b1306aa933f3ce5260f30336cf71454",
+                      "bytes":  184716,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:35-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.cyberpunk.net/build/images/cyberpunk/character/character-judy@1x-102e10e0.png",
+                      "local_path":  "assets/af75fb3284a1-character-judy@1x-102e10e0.png",
+                      "sha256":  "af75fb3284a15542b18b666d84e8b44fda081976c91df734a63b040a956bb8cc",
+                      "bytes":  99737,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:35-04:00"
+                  },
+                  {
+                      "original_url":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1794474878",
+                      "local_path":  "assets/ec7f40415a11-ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg",
+                      "sha256":  "ec7f40415a114235c549a8ec94020e4fe29af61b128c3a1ae4ed8e85287f6f72",
+                      "bytes":  349046,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:34-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.cyberpunk.net/build/images/cyberpunk/character/character-jackie@1x-907b804d.png",
+                      "local_path":  "assets/bfaba40e163a-character-jackie@1x-907b804d.png",
+                      "sha256":  "bfaba40e163a1c9ffea2d4ae42587a07ea5c2ff4eb48ab6849f1d1e74d836dd1",
+                      "bytes":  123682,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:35-04:00"
+                  }
+              ],
+    "Count":  7
+}

@@ -1,0 +1,212 @@
+﻿{
+    "value":  [
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-zero-female.png",
+                      "local_path":  "assets/e1c75a011cc9-role-poster-zero-female.png",
+                      "sha256":  "e1c75a011cc91e21dc5e103c1c5a467322cc92d24f8ddefc82fdae0ddd723ad6",
+                      "bytes":  161213,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:41-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260618/role-poster-ka.png",
+                      "local_path":  "assets/ca9a513c8b79-role-poster-ka.png",
+                      "sha256":  "ca9a513c8b7900d6859dba65628abe8511ab308074f1f5e1ae90f9ef9dd37ee7",
+                      "bytes":  174581,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:42-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-fadiya.png",
+                      "local_path":  "assets/605997d7b869-role-poster-fadiya.png",
+                      "sha256":  "605997d7b86931e7a35148138f1ccbe09228da46a64b8bf332a02854eb4ee0f2",
+                      "bytes":  178764,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:43-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260513/role-poster-xun.png",
+                      "local_path":  "assets/09d1ef8d0db8-role-poster-xun.png",
+                      "sha256":  "09d1ef8d0db8a4ea9a42dd7031e2d67344410b42b0b77f256a60eacb83d609a5",
+                      "bytes":  794173,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:42-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-baicang.png",
+                      "local_path":  "assets/e949cd30b7cd-role-poster-baicang.png",
+                      "sha256":  "e949cd30b7cd3e2a76a4a4cdea0a54ab4da5ac3a599dd53d1fceccd43e95c4ed",
+                      "bytes":  205641,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:43-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-hasuoer.png",
+                      "local_path":  "assets/b31cc9bd2f6c-role-poster-hasuoer.png",
+                      "sha256":  "b31cc9bd2f6c838b2764e82fb3636c08c7ee9ac1de571cccce3aaa925ba286cf",
+                      "bytes":  195740,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:43-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main261202/role-poster-exe.png",
+                      "local_path":  "assets/22caddb2473a-role-poster-exe.png",
+                      "sha256":  "22caddb2473af002e3809b795a9abe27f9b5bbe0fc2cea6413b1a56242759003",
+                      "bytes":  649685,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:41-04:00"
+                  },
+                  {
+                      "original_url":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/b0b3fc2d349d956c2e0f12cc06d454e2c1f424aa/ss_b0b3fc2d349d956c2e0f12cc06d454e2c1f424aa.1920x1080.jpg?t=1796813155",
+                      "local_path":  "assets/8fc95941825e-ss_b0b3fc2d349d956c2e0f12cc06d454e2c1f424aa.1920x1080.jpg",
+                      "sha256":  "8fc95941825eb0ee52a6b54a642025c5948f8644bc697f3cd383c76c20142b7b",
+                      "bytes":  892198,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:40-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260708/role-poster-zhen.png",
+                      "local_path":  "assets/5e783d427873-role-poster-zhen.png",
+                      "sha256":  "5e783d4278738d7402b67e084b8fa8edd50792b9bce37594951a26e6e94cb244",
+                      "bytes":  164712,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:42-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-dfde.png",
+                      "local_path":  "assets/18912ac40825-role-poster-dfde.png",
+                      "sha256":  "18912ac408252f70d01e068cb3adfa68a0ef1e0ba3ee4ae5a37b424e8da329c0",
+                      "bytes":  165962,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:43-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main261021/role-poster-mingyin.png",
+                      "local_path":  "assets/92acde5b83a8-role-poster-mingyin.png",
+                      "sha256":  "92acde5b83a8fadc167b14bb8e44331d2f89bd1dcdedf14a4565026cd56aeb5e",
+                      "bytes":  162904,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:41-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-nanally.png",
+                      "local_path":  "assets/ce147ea0ef4c-role-poster-nanally.png",
+                      "sha256":  "ce147ea0ef4c69551a07a7a7dfe8409d4c8844bf278b191ea2c2fd2226bd18be",
+                      "bytes":  188333,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:42-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-zaowu.png",
+                      "local_path":  "assets/17d2835be5bd-role-poster-zaowu.png",
+                      "sha256":  "17d2835be5bdc7bba5627257c5409c67138182b8d468ab4b5ccd3b6288413968",
+                      "bytes":  178422,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:43-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-mint.png",
+                      "local_path":  "assets/6832ff4183e3-role-poster-mint.png",
+                      "sha256":  "6832ff4183e3e2ae9b6e2b39100381263a84220a26c7ee52907d53a1b1e5d46d",
+                      "bytes":  172368,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:42-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-jiuyuan.png",
+                      "local_path":  "assets/a5ba1c445ba7-role-poster-jiuyuan.png",
+                      "sha256":  "a5ba1c445ba7b7a8cb6c3a75d0dab150d3d0bfb79e215178bdaeac074476ef16",
+                      "bytes":  179515,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:43-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260729/role-poster-yi.png",
+                      "local_path":  "assets/24be8029d480-role-poster-yi.png",
+                      "sha256":  "24be8029d48097b1e4516a076ceb020afeb2dc0ee3ebad08adca0c32f22cce1b",
+                      "bytes":  175572,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:42-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260930/role-poster-heiyu.png",
+                      "local_path":  "assets/c89d23d8ee97-role-poster-heiyu.png",
+                      "sha256":  "c89d23d8ee9741da4319a22f9a0fe4b4df77c3e77da801264a96476e50a8c3b7",
+                      "bytes":  216041,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:41-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260603/role-poster-an.png",
+                      "local_path":  "assets/81f212bc411f-role-poster-an.png",
+                      "sha256":  "81f212bc411ff361af9681835ce7d747eea8099a7b31a9f27b0f73da1701ad02",
+                      "bytes":  174333,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:42-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-zero-male.png",
+                      "local_path":  "assets/2a5ef0e08856-role-poster-zero-male.png",
+                      "sha256":  "2a5ef0e08856b7b31a15d5b010fdb3d8eccf8ea1b9eb190d34b6279323c4d6eb",
+                      "bytes":  176609,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:41-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main261111/role-poster-yem.png",
+                      "local_path":  "assets/d00cd85454db-role-poster-yem.png",
+                      "sha256":  "d00cd85454db330d6d283bd9065237366b4407ea264d6a3d1d4bad5eab0d299a",
+                      "bytes":  180452,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:41-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260819/role-poster-canhong.png",
+                      "local_path":  "assets/02bc3279431c-role-poster-canhong.png",
+                      "sha256":  "02bc3279431c0271b1f9d1a3c88cdfd42abeb76a2ce474b5ffcab51f2b81c003",
+                      "bytes":  189923,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:41-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260402/role-poster-xiaozhi.png",
+                      "local_path":  "assets/6eea23f12780-role-poster-xiaozhi.png",
+                      "sha256":  "6eea23f1278086718275b13f14e2d3296df0e2ab8eecc0b9889f6440d7cbe964",
+                      "bytes":  178312,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:42-04:00"
+                  },
+                  {
+                      "original_url":  "https://nte.perfectworld.com/public/m/images/main260909/role-poster-lingke.png",
+                      "local_path":  "assets/7bc544f1cbb6-role-poster-lingke.png",
+                      "sha256":  "7bc544f1cbb6069527c0d06abbc60991f85ca3cd1b49386b18c74c71b5def86a",
+                      "bytes":  175271,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:41-04:00"
+                  }
+              ],
+    "Count":  23
+}

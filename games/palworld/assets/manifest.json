@@ -1,0 +1,23 @@
+﻿{
+    "value":  [
+                  {
+                      "original_url":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1797307552",
+                      "local_path":  "assets/bd346765662b-ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg",
+                      "sha256":  "bd346765662b515e7c3eef9a3c29f71789a746efcd7c07d748888792621437a2",
+                      "bytes":  505562,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:43-04:00"
+                  },
+                  {
+                      "original_url":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/648ed4266fc18f413292292741304ef648421c55/ss_648ed4266fc18f413292292741304ef648421c55.1920x1080.jpg?t=1797307552",
+                      "local_path":  "assets/bc72745a8f12-ss_648ed4266fc18f413292292741304ef648421c55.1920x1080.jpg",
+                      "sha256":  "bc72745a8f12bcb942deae8b2999c5d98f9640d8441d2a9bd4cf8315ec9a0ccc",
+                      "bytes":  497987,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:43-04:00"
+                  }
+              ],
+    "Count":  2
+}

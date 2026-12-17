@@ -1,0 +1,140 @@
+﻿{
+    "value":  [
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-14.jpg",
+                      "local_path":  "assets/88ccc4764e84-screen-14.jpg",
+                      "sha256":  "88ccc4764e84bc3e750dcffee5301486dfde41c21320c2ab9ad507bf8b52c3e3",
+                      "bytes":  147990,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-12.jpg",
+                      "local_path":  "assets/7481215a32e7-screen-12.jpg",
+                      "sha256":  "7481215a32e717796652804157713b6c85128a7765719fc980c142165aa876f3",
+                      "bytes":  72941,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-06.jpg",
+                      "local_path":  "assets/1120764090cd-screen-06.jpg",
+                      "sha256":  "1120764090cdcf7a0bc82aca4440485a6230494eb1c3d2a78c4aec24af2ff7b5",
+                      "bytes":  355241,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-11.jpg",
+                      "local_path":  "assets/27897665a282-screen-11.jpg",
+                      "sha256":  "27897665a282e61d72c2e404d91e87d4b555a9a23bced0cf4a2a33591cc7c193",
+                      "bytes":  223953,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-04.jpg",
+                      "local_path":  "assets/96648329544f-screen-04.jpg",
+                      "sha256":  "96648329544f97d16b6449edfda4d31875af4af064fc4ff5fe2bddcd7295f07a",
+                      "bytes":  232700,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-08.jpg",
+                      "local_path":  "assets/4805e3147fa4-screen-08.jpg",
+                      "sha256":  "4805e3147fa4d151cb6096d7500e5f46260c29113854603d233b3c9c20808fc8",
+                      "bytes":  335596,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-07.jpg",
+                      "local_path":  "assets/c30d01d7fd05-screen-07.jpg",
+                      "sha256":  "c30d01d7fd051144b34050637551d74ae6ef88265092fa4c986b6e72d14194da",
+                      "bytes":  145960,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-10.jpg",
+                      "local_path":  "assets/d82e706ffc44-screen-10.jpg",
+                      "sha256":  "d82e706ffc441b24a48be9128104f5f55e3c1e9993adb325f33ff96f3aec974e",
+                      "bytes":  210515,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg?t=1790708992",
+                      "local_path":  "assets/d8fbd0878db1-ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg",
+                      "sha256":  "d8fbd0878db1f4b2a5c1bfe57c2a402626561d03803fd6376df084f7ff2520e2",
+                      "bytes":  664998,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-09.jpg",
+                      "local_path":  "assets/fe74c3403190-screen-09.jpg",
+                      "sha256":  "fe74c3403190e4a9503b89b429d528035db53ec3cbe069e9e7f5e7939c12cd0b",
+                      "bytes":  189377,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-13.jpg",
+                      "local_path":  "assets/d7c120433525-screen-13.jpg",
+                      "sha256":  "d7c120433525c5278614429a5299c06be8aa9199833c886ab9d9d22fc78f0e36",
+                      "bytes":  116227,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-01.jpg",
+                      "local_path":  "assets/b246a4e1914e-screen-01.jpg",
+                      "sha256":  "b246a4e1914ebb9c36d3650e4738a833d8465116631b3dc65594ef87e1b844cb",
+                      "bytes":  202891,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-02.jpg",
+                      "local_path":  "assets/9b8fc3037ca8-screen-02.jpg",
+                      "sha256":  "9b8fc3037ca84a6129ea8bf1f70c8288401b0ebbf607bddefa4c2fdfcea38e53",
+                      "bytes":  354007,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-05.jpg",
+                      "local_path":  "assets/a26455293fa8-screen-05.jpg",
+                      "sha256":  "a26455293fa81e0316d02501497ae52998eca18651bbd5facc4c1cad026fddb6",
+                      "bytes":  161582,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:39-04:00"
+                  },
+                  {
+                      "original_url":  "https://cdn-hogwartslegacy.warnerbrosgames.com/media/screen-03.jpg",
+                      "local_path":  "assets/620189e5e544-screen-03.jpg",
+                      "sha256":  "620189e5e54434732d211fcb4375fab29641b0fdf9025dbc638157694af2ed53",
+                      "bytes":  228172,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  }
+              ],
+    "Count":  15
+}

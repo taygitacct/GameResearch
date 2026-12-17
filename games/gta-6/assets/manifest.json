@@ -1,0 +1,86 @@
+﻿{
+    "value":  [
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_15.0m-_zb~mcy2zr.jpg?akim=1\u0026imdensity=1\u0026imwidth=1024",
+                      "local_path":  "assets/ecdd8e5b48ac-Jason_and_Lucia_15.0m-_zb~mcy2zr.jpg",
+                      "sha256":  "ecdd8e5b48ace71cf2762b4ecc00f8f623a0b864d31aa20769abb53a7a0b592b",
+                      "bytes":  80991,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:37-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/Lucia_Caminos_11.0j617-ylicowx.jpg?akim=1\u0026imdensity=1\u0026imwidth=1024",
+                      "local_path":  "assets/80ec37d9f31f-Lucia_Caminos_11.0j617-ylicowx.jpg",
+                      "sha256":  "80ec37d9f31f4626e69ed1c0177c7f3a3a61d744002dca5059070434ecb9861d",
+                      "bytes":  78254,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:37-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/Jason_Duval_11.019l5gj6~0~0v.jpg?akim=1\u0026imdensity=1\u0026imwidth=3840",
+                      "local_path":  "assets/12f97b87859b-Jason_Duval_11.019l5gj6~0~0v.jpg",
+                      "sha256":  "12f97b87859be81b86e6971a383f6d222b63ffb0f67e90c265b08bd3ab582a0b",
+                      "bytes":  671276,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:37-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/Brian_Heder_01.0r.ute88os9k-.jpg?akim=1\u0026imdensity=1\u0026imwidth=3840",
+                      "local_path":  "assets/f38e95624050-Brian_Heder_01.0r.ute88os9k-.jpg",
+                      "sha256":  "f38e956240503c1ffe220b78d4814a1d95e6a453cc53f99a09f5a689bafacd1a",
+                      "bytes":  352917,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:37-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/Real_Dimez_01.0djwwboo8-glx.jpg?akim=1\u0026imdensity=1\u0026imwidth=3840",
+                      "local_path":  "assets/6b7df635a2ec-Real_Dimez_01.0djwwboo8-glx.jpg",
+                      "sha256":  "6b7df635a2ecee3420f041296ea3f485dfea6806782826d86076766d8caebc37",
+                      "bytes":  688071,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/Raul_Bautista_01.0md1ii-yrn96r.jpg?akim=1\u0026imdensity=1\u0026imwidth=3840",
+                      "local_path":  "assets/505abf2c0b83-Raul_Bautista_01.0md1ii-yrn96r.jpg",
+                      "sha256":  "505abf2c0b83f157e014daea311d433aee4651e32658ae767da1675cb1adb5a4",
+                      "bytes":  266164,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/Cal_Hampton_01.0xlil231_osh4.jpg?akim=1\u0026imdensity=1\u0026imwidth=3840",
+                      "local_path":  "assets/9fef7a2537ed-Cal_Hampton_01.0xlil231_osh4.jpg",
+                      "sha256":  "9fef7a2537ed1d54d489adbe5959c139c0df1b72b4fc8f32f7ac908fc14818df",
+                      "bytes":  536588,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:37-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/DreQuan_Priest_01.0_0~wi-ipdj35.jpg?akim=1\u0026imdensity=1\u0026imwidth=3840",
+                      "local_path":  "assets/dfc18f843c8d-DreQuan_Priest_01.0_0~wi-ipdj35.jpg",
+                      "sha256":  "dfc18f843c8d36a90a5329ab8715340db317083e94f6809a0aac32a39ee388f1",
+                      "bytes":  752480,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  },
+                  {
+                      "original_url":  "https://www.rockstargames.com/VI/_next/static/media/Boobie_Ike_01.0-wji2pg5anfs.jpg?akim=1\u0026imdensity=1\u0026imwidth=3840",
+                      "local_path":  "assets/f8f8e9b106d2-Boobie_Ike_01.0-wji2pg5anfs.jpg",
+                      "sha256":  "f8f8e9b106d23a4e3ab813afdefb3ee0246f0679f0d70a70a7a07f04b0cd48c4",
+                      "bytes":  793120,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:38-04:00"
+                  }
+              ],
+    "Count":  9
+}

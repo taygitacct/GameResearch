@@ -1,0 +1,47 @@
+[
+  {
+    "original_url": "https://project-rk.com/img/0022-data-pf.png",
+    "local_path": "assets/0022-data-pf.png",
+    "sha256": "950930f437d07bb3105f873eab510e43e77051e77b1b9b78c64c103727cafa07",
+    "bytes": 319754,
+    "content_type": "image/png",
+    "source_markdown": "art-direction-and-visual-references.md",
+    "downloaded_at": "2026-12-17T01:25:03-04:00"
+  },
+  {
+    "original_url": "https://project-rk.com/img/0022-prkplayersapril300milestone.png",
+    "local_path": "assets/0022-prkplayersapril300milestone.png",
+    "sha256": "3e74be58eb1280e8cf4134e987523a92553f9ab17fb5d5b82b6ca27ebdaf401b",
+    "bytes": 4595862,
+    "content_type": "image/png",
+    "source_markdown": "art-direction-and-visual-references.md",
+    "downloaded_at": "2026-12-17T01:25:03-04:00"
+  },
+  {
+    "original_url": "https://project-rk.com/img/0023-gmi-example.png",
+    "local_path": "assets/0023-gmi-example.png",
+    "sha256": "b706f170b6a3da4626b56328572873555a32683c5bfec21c9ebd90e970baa092",
+    "bytes": 569068,
+    "content_type": "image/png",
+    "source_markdown": "art-direction-and-visual-references.md",
+    "downloaded_at": "2026-12-17T01:25:03-04:00"
+  },
+  {
+    "original_url": "https://project-rk.com/img/spiritech-collage.webp",
+    "local_path": "assets/spiritech-collage.webp",
+    "sha256": "a70543b7c7a4a0cdfba13d353235595567aba91c4d22229d9ac303528b4ea254",
+    "bytes": 444984,
+    "content_type": "image/webp",
+    "source_markdown": "art-direction-and-visual-references.md",
+    "downloaded_at": "2026-12-17T01:25:03-04:00"
+  },
+  {
+    "original_url": "https://project-rk.com/img/Stats-Jan-12-2026.png",
+    "local_path": "assets/Stats-Jan-12-2026.png",
+    "sha256": "4e149c9b32fbc3c4d7935a17795974ce231d116e66a403d4d6b0f0b35abde222",
+    "bytes": 820013,
+    "content_type": "image/png",
+    "source_markdown": "art-direction-and-visual-references.md",
+    "downloaded_at": "2026-12-17T01:25:03-04:00"
+  }
+]

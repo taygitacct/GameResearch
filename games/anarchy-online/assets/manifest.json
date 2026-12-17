@@ -1,0 +1,29 @@
+[
+  {
+    "original_url": "https://www.anarchy-online.com/images/logo.svg",
+    "local_path": "assets/ao-official-logo.svg",
+    "sha256": "7f138679fabbdee5f7de185d84f543e75b1087951be49b093d613892d4ed76c3",
+    "bytes": 26548,
+    "content_type": "image/svg+xml",
+    "source_markdown": "art-direction-and-visual-references.md",
+    "downloaded_at": "2026-12-17T01:25:28-04:00"
+  },
+  {
+    "original_url": "https://www.anarchy-online.com/images/gameplay-1.jpg",
+    "local_path": "assets/ao-official-gameplay-1.jpg",
+    "sha256": "7217753ea033ef418b98467b80f04f0284fb17f10824fae2ea26627681151379",
+    "bytes": 78052,
+    "content_type": "image/jpeg",
+    "source_markdown": "art-direction-and-visual-references.md",
+    "downloaded_at": "2026-12-17T01:25:28-04:00"
+  },
+  {
+    "original_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/396280/header.jpg?t=1683102737",
+    "local_path": "assets/ao-steam-header.jpg",
+    "sha256": "ded1e9434cb205a27b8f01ae05b31aafd5c8b16cb41b05391171eb2fd6179cdf",
+    "bytes": 36601,
+    "content_type": "image/jpeg",
+    "source_markdown": "overview.md",
+    "downloaded_at": "2026-12-17T01:25:29-04:00"
+  }
+]

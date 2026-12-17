@@ -1,0 +1,14 @@
+{
+  "chassis_id": "chassis_rwd_coupe_01",
+  "display_name": "Kurogane RS-240",
+  "drivetrain": "RWD",
+  "mass_kg": 1240,
+  "front_weight_pct": 0.53,
+  "base_horsepower": 245,
+  "base_lateral_grip_g": 0.96,
+  "base_braking_g": 0.94,
+  "tire_pressure_cold_psi": {
+    "front": 28.5,
+    "rear": 28.0
+  }
+}

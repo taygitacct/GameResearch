@@ -1,0 +1,41 @@
+﻿{
+    "value":  [
+                  {
+                      "original_url":  "https://champions.pokemon.com/_images/home/battle-focused/player_boy_RGB.png",
+                      "local_path":  "assets/874f13183ce1-player_boy_RGB.png",
+                      "sha256":  "874f13183ce14bccb72bc36a0e945ba76b8c6a50927402b41e4cbedca36e7e35",
+                      "bytes":  227990,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:45-04:00"
+                  },
+                  {
+                      "original_url":  "https://champions.pokemon.com/_images/home/battle-focused/player_girl_RGB.png",
+                      "local_path":  "assets/83aa153bcb1e-player_girl_RGB.png",
+                      "sha256":  "83aa153bcb1e4f3194f1958c8dcb7b2ccf496a9ca552d49933ae0d103ef32cd9",
+                      "bytes":  247093,
+                      "content_type":  "image/png",
+                      "source_markdown":  "world-and-characters.md",
+                      "downloaded_at":  "2026-12-17T01:14:45-04:00"
+                  },
+                  {
+                      "original_url":  "https://champions.pokemon.com/_images/home/overview/game-screenshot-1.png",
+                      "local_path":  "assets/79a551e9fe0c-game-screenshot-1.png",
+                      "sha256":  "79a551e9fe0cfd41f89d692d60ff95578a54e53f4775fd3ca1bd5230b0e5e346",
+                      "bytes":  2207162,
+                      "content_type":  "image/png",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:45-04:00"
+                  },
+                  {
+                      "original_url":  "https://champions.pokemon.com/_images/gameplay/battle-gallery/en/gallery-1.jpg",
+                      "local_path":  "assets/9c5cb279cfdf-gallery-1.jpg",
+                      "sha256":  "9c5cb279cfdf38ad072bd306c80f2408cf1c161d6dbe291eed8a99aef269b8a3",
+                      "bytes":  118268,
+                      "content_type":  "image/jpeg",
+                      "source_markdown":  "art-direction-and-visual-references.md",
+                      "downloaded_at":  "2026-12-17T01:14:45-04:00"
+                  }
+              ],
+    "Count":  4
+}
