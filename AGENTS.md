@@ -6,12 +6,12 @@ Continue the sourced research library described in [RESEARCH-PLAN.md](RESEARCH-P
 
 ## Current handoff
 
-- The catalog contains 32 unique game/clone profiles. Enshrouded appears in two source categories but has one profile folder.
+- The catalog contains 40 unique game/clone profiles (updated 2026-12-19 with HD-2D/arena research targets: [Vampire Survivors](games/vampire-survivors/README.md), [Fortnite](games/fortnite/README.md), [Pokémon Red](games/pokemon-red/README.md), [Pokémon Blue](games/pokemon-blue/README.md), [Octopath Traveler II](games/octopath-traveler-ii/README.md), [Sea of Stars](games/sea-of-stars/README.md), [Halls of Torment](games/halls-of-torment/README.md), and [Brotato](games/brotato/README.md)). Enshrouded appears in two source categories but has one profile folder.
 - New MMORPG profiles: [World of Warcraft](games/world-of-warcraft/README.md), [Anarchy Online](games/anarchy-online/README.md), and [Project Rubi-Ka](games/project-rubi-ka/README.md).
 - Every game folder has the seven core profile pages: `README.md`, `overview.md`, `gameplay-and-systems.md`, `world-and-characters.md`, `art-direction-and-visual-references.md`, `technical-and-assets.md`, and `sources.md`.
-- All 32 visual-reference pages have prompt-ready content and implementation dossiers. The profile pages remain sourced baselines, not completed dossiers.
-- Run structural validation across 32 game folders, including 8 required pages: README, overview, gameplay/systems, world/characters, art, technical, sources, and prompts.
-- Scope progress was estimated at approximately 48% in the master plan and research todos. This is a rough coverage estimate, not time elapsed; do not present it as a precise measurement.
+- All 40 visual-reference pages have prompt-ready content and implementation dossiers. The 8 HD-2D/arena benchmark profiles also include `research-questions.md` and `data/*.json` structured research datasets, supported by the special research project filed under [projects/hd2d-overhaul-research/](projects/hd2d-overhaul-research/README.md) (guides `01`–`10`, master blueprint, and Gemini-Helium handoff guide). The profile pages remain sourced baselines, not completed dossiers.
+- Run structural validation across 40 game folders, including 8 required pages: README, overview, gameplay/systems, world/characters, art, technical, sources, and prompts.
+- Scope progress was estimated at approximately 56% in the master plan after adding all 8 HD-2D/arena benchmark profiles and guides `01`–`10`. This is a rough coverage estimate, not time elapsed; do not present it as a precise measurement.
 - Direct public media discovered in Markdown may be preserved in each game's `assets/` directory. Every localized asset has a `manifest.json` record containing its original URL and provenance. Source-page links and unverified media remain external.
 - Do not mark the catalog complete: detailed systems, complete biographies, per-character gameplay-image mapping, and technical/file research are incomplete across the catalog.
 

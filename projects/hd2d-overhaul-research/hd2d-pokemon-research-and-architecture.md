@@ -13,10 +13,18 @@
 * **Pokémon Blue** — Version-exclusive encounter balancing, trade/evolution incentives, and foundational RPG state flags.
 
 ### Project Research Notes
-* **Core Focus:**
+* **Core Focus:** Synthesizing an **HD-2D pixel-art RPG hybrid** (Three.js 3D world + PixiJS v8 HUD) combining *Pokémon Red/Blue*'s grid exploration, 256-weight encounter tables, HM/badge gating, and bitfield state flags with *Vampire Survivors*' auto-fire wave escalation, 6+6 evolution synergies, and 500-entity readability, framed by *Fortnite*'s vibrant color grading, Day Sequence skybox lighting, UI clarity, and Storm boundary VFX.
+* **New Sourced Dossiers & JSON Datasets (added 2026-12-19):**
+  * [Vampire Survivors](../../games/vampire-survivors/README.md) — [JSON dataset](../../games/vampire-survivors/data/vampire-survivors-dataset.json)
+  * [Fortnite (extended media pack)](../../games/fortnite/README.md) — [JSON dataset](../../games/fortnite/data/fortnite-dataset.json)
+  * [Pokémon Red](../../games/pokemon-red/README.md) — [JSON dataset](../../games/pokemon-red/data/pokemon-red-dataset.json)
+  * [Pokémon Blue](../../games/pokemon-blue/README.md) — [JSON dataset](../../games/pokemon-blue/data/pokemon-blue-dataset.json)
 * **Mechanics / Features to Adapt:**
-* **Visual / Media References to Gather:**
-* **Action Items:**
+  * *Vampire Survivors:* 500-enemy cap, pickup consolidation, Curse (4-axis) vs. Charm (2-axis), deterministic `Max Weapon + Catalyst + 10:00 Chest` evolution matrix, Gold Fever accelerating decay, Reaper hard-clock (`Level × 655,350`).
+  * *Fortnite:* Multi-phase shrinking Storm (`3×` Storm Sickness), minimap safe-zone path vector, white→yellow→red timer escalation, non-black `HemisphereLight` twilight fill, Performance vs. Cinematic rendering presets.
+  * *Pokémon Red & Blue:* 256-byte step + 10-slot `[51,51,39,25,25,25,13,13,11,3]` encounter roller, HM+Badge dual-gate puzzles, persistent `EventFlagStore` bitfield, single-codebase dual-edition JSON overrides.
+* **Visual / Media References to Gather:** Direct canonical slugs on `fortnite.com/news`, `unrealengine.com/en-US/tech-blog`, and ArtStation storm-wall / Day Sequence shader portfolios (logged in `games/fortnite/research-questions.md`).
+* **Action Items:** Wire `01-tiled-json-to-3d-map-loader.md` + `02-sprite-sheet-animation-and-facing.md` + `03-post-processing-tiltshift-dof-and-bloom.md` into Milestone 1 greybox with JSON encounter/wave/lighting presets from the four new datasets.
 
 ---
 
@@ -591,7 +599,34 @@ bootstrap();
 
 ## General Scratchpad & Implementation Log
 
-* **Date / Milestone:**
+* **Date / Milestone:** 2026-12-19 — Completed all 8 recommended HD-2D research tracks (guides `04`–`10` + 4 benchmark game dossiers), expanding the catalog from 36 → 40 game folders.
 * **Completed Upgrades:**
-* **Bugs / Edge Cases Encountered:**
-* **Next Steps:**
+  * Created 4 initial HD-2D target game folders (+ `research-questions.md` + `data/*.json`): *Vampire Survivors*, *Fortnite*, *Pokémon Red*, and *Pokémon Blue* (catalog 32 → 36).
+  * Filled Vampire Survivors gaps: all 8 DLC release dates (2022–2026, free/paid), v1.14 online co-op (2025-10-31) + v1.15 polish (2026-06), complete 22 Arcanas (`0`–`XXI`, confirming *XIX – Heart of Fire*), and *Mad Forest*/*Inlaid Library* timelines ([wave-and-arcana-tables.md](../../games/vampire-survivors/wave-and-arcana-tables.md)).
+  * Built Kanto route-by-route *Red* vs. *Blue* encounter tables (Routes 1–25 + major dungeons) in [kanto-encounter-tables.md](../../games/pokemon-red/kanto-encounter-tables.md) and [kanto-encounter-tables.json](../../games/pokemon-red/data/kanto-encounter-tables.json).
+  * Expanded `01` (chunk batching, texture bleeding, cross-game Tiled layers, stairs/one-way ledges), `02` (instanced UV animation for 500 entities, zero-alloc camera basis, hysteresis, grass depth masking), and `03` (DoF halo fixes, tiered bloom budgets, Performance Mode presets, SGB/biome LUTs, WebGL2 state-leak pitfalls).
+  * Authored 7 new numbered HD-2D engineering guides:
+    * [04 — Adaptive Audio & Polyphony Throttling](04-adaptive-audio-and-polyphony-throttling.md)
+    * [05 — HD-2D Camera Choreography & Battle Transitions](05-hd2d-camera-choreography-and-battle-transitions.md)
+    * [06 — Spatial Partitioning & Fixed-Timestep Simulation](06-spatial-partitioning-and-fixed-timestep-sim.md)
+    * [07 — Enemy AI, Swarm Steering & Boss Telegraphs](07-enemy-ai-swarm-steering-and-boss-telegraphs.md)
+    * [08 — Palette LUTs & Unified Day/Night Lighting Spec](08-palette-luts-and-day-night-lighting-spec.md)
+    * [09 — Pixel-Art UI, HUD & Dialog Architecture (PixiJS v8)](09-pixel-ui-hud-and-dialog-architecture.md)
+    * [10 — Save Migrations, Checksums & Headless Fuzz Testing](10-save-migrations-checksums-and-fuzz-testing.md)
+  * Added 4 new HD-2D/arena benchmark dossiers (catalog 36 → 40, each with 8 required pages + `research-questions.md` + `data/*.json`): [Octopath Traveler II](../../games/octopath-traveler-ii/README.md), [Sea of Stars](../../games/sea-of-stars/README.md), [Halls of Torment](../../games/halls-of-torment/README.md), and [Brotato](../../games/brotato/README.md).
+  * Updated `Games-Research.txt`, `RESEARCH-PLAN.md`, and `AGENTS.md` to track all 40 folders.
+* **Bugs / Edge Cases Encountered:** Corrected Reaper HP constant (`655,350 = 0xFFFF × 10`). Caught and excluded inaccurate Gen 1 encounter claims (*Mankey* on Route 4, *Meowth* in Red on Route 7) and reconciled *Route 22* Nidoran♂/♀ 40%/5% swap. Flagged `waterMat` no-op UV offset & shared `Texture.offset` traps in `01`/`02`.
+* **Next Steps:** Ready to hand off to your separate HD-2D game codebase; optional deep-dives remain open per each dossier's `research-questions.md`.
+
+---
+
+## Research Tracks Index (Completed 2026-12-19)
+
+1. **Audio & Adaptive Music Architecture:** Completed in [04-adaptive-audio-and-polyphony-throttling.md](04-adaptive-audio-and-polyphony-throttling.md).
+2. **HD-2D Camera Choreography & Battle Transitions:** Completed in [05-hd2d-camera-choreography-and-battle-transitions.md](05-hd2d-camera-choreography-and-battle-transitions.md).
+3. **2D Spatial Partitioning & Fixed-Timestep Simulation:** Completed in [06-spatial-partitioning-and-fixed-timestep-sim.md](06-spatial-partitioning-and-fixed-timestep-sim.md).
+4. **Enemy AI & Swarm Flow-Fields / Steering:** Completed in [07-enemy-ai-swarm-steering-and-boss-telegraphs.md](07-enemy-ai-swarm-steering-and-boss-telegraphs.md).
+5. **Procedural Palette & Day/Night Transition Benchmarks:** Completed in [08-palette-luts-and-day-night-lighting-spec.md](08-palette-luts-and-day-night-lighting-spec.md).
+6. **Pixel-Art UI/HUD & Dialog System Patterns (PixiJS v8):** Completed in [09-pixel-ui-hud-and-dialog-architecture.md](09-pixel-ui-hud-and-dialog-architecture.md).
+7. **Save Migration, Checksums & Headless Fuzz Testing:** Completed in [10-save-migrations-checksums-and-fuzz-testing.md](10-save-migrations-checksums-and-fuzz-testing.md).
+8. **Direct Reference Title Additions:** Completed — [Octopath Traveler II](../../games/octopath-traveler-ii/README.md), [Sea of Stars](../../games/sea-of-stars/README.md), [Halls of Torment](../../games/halls-of-torment/README.md), and [Brotato](../../games/brotato/README.md).

@@ -44,3 +44,13 @@ MMORPG:
 World of Warcraft — profile added: games/world-of-warcraft
 Anarchy Online — profile added: games/anarchy-online
 Project Rubi-Ka
+
+HD-2D Research Targets (added 2026-12-19):
+Vampire Survivors — profile added: games/vampire-survivors
+Fortnite — profile added: games/fortnite
+Pokémon Red — profile added: games/pokemon-red
+Pokémon Blue — profile added: games/pokemon-blue
+Octopath Traveler II — profile added: games/octopath-traveler-ii
+Sea of Stars — profile added: games/sea-of-stars
+Halls of Torment — profile added: games/halls-of-torment
+Brotato — profile added: games/brotato

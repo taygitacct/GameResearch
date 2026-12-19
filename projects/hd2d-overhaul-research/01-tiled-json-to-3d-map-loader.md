@@ -399,3 +399,61 @@ export function resolveMovementWithColliders(
   }
 }
 ```
+
+---
+
+## 4. Research Deep-Dive: Scaling Beyond the Starter Loader
+
+> **Scope note:** Architectural research reference only for your separate HD-2D game project (no code changes made in this workspace).
+
+The starter `TiledMapBuilder` creates one `THREE.Mesh` per ground/cliff tile — ideal for small prototype rooms, **but a draw-call bottleneck** on Kanto-scale routes (`60×60`+ tiles) or large survival arenas.
+
+### 4.1 Draw-Call & Geometry Batching Strategy
+| Approach | Draw Calls (`40×40` map) | Pros | Cons / Trade-offs | Best Fit |
+| :--- | :---: | :--- | :--- | :--- |
+| One `THREE.Mesh` per tile *(starter)* | ~1,600+ | Trivially simple per-tile materials | CPU overhead kills 60 FPS on mobile/integrated GPUs | Tiny test rooms (`≤16×16`) |
+| `THREE.InstancedMesh` grouped by material/atlas tile | ~1–16 | Minimal boilerplate; GPU instancing cuts draw calls drastically | Per-instance UV requires a custom `instanceUvOffset` vertex attribute | Rapid HD-2D prototyping |
+| **Greedy/Merged Chunk BufferGeometry** (e.g., `16×16` chunks) | 1 per chunk + atlas | Removes hidden internal cliff faces (huge overdraw/shadow savings); ideal for frustum culling | Requires baking UVs per quad and rebuilding chunk on dynamic edits | Full RPG routes & open survival stages |
+
+### 4.2 Classic Tile-Atlas Texture Bleeding & Fixes
+When a nearest-neighbor atlas tile samples right at UV edge `0.0` or `1.0`, floating-point precision can bleed 1 px from the neighbor tile during camera movement (`pixel seams`).
+- **Fix 1 — Half-Texel UV Inset:** Shrink each tile's UV rectangle inward by `0.5 / atlasWidth` and `0.5 / atlasHeight` (with `NearestFilter`).
+- **Fix 2 — 1–2 px Tile Extrusion (Preferred):** Configure Tiled / TexturePacker to duplicate each tile's outer border pixels into a 1–2 px padded margin around every cell.
+- **Fix 3 — Snap Cliff Heights:** Keep `elevation` multiples clean (`0.5`, `1.0`, `1.5`, `2.0`) so side-wall UVs tile predictably without stretched pixels.
+
+### 4.3 Separate Cliff Top Caps vs. Vertical Side Walls
+The starter `BoxGeometry(1, elevation, 1)` applies the *same* tile texture to top grass and vertical cliff sides, which stretches pixel art vertically when `elevation > 1.0`.
+- **Research Pattern:** Use **6-material box face arrays** (or merged face-specific quads) assigning `topTileId` to `+Y`, `wallTileId` (repeating vertically by `Math.ceil(elevation)`) to `±X`/`±Z`, and **omitting `-Y` bottom faces + shared internal faces** between adjacent solid cliff blocks.
+
+---
+
+## 5. Cross-Game Layer Conventions (Pokémon Red/Blue + Vampire Survivors + Fortnite)
+
+Extend Tiled's JSON layer contract cleanly using optional data layers so **one map format** supports exploration RPGs, survivor arenas, and atmospheric biome shifts:
+
+| Layer / Property | Source Research Game | Architectural Role in HD-2D |
+| :--- | :--- | :--- |
+| **`Encounters` (Tile or Object Layer)** | *Pokémon Red & Blue* (`256`-byte engine) | Binds `zoneId`, `surface` (`grass` / `cave` / `water`), and `stepRateOutOf256` (`25` grass, `10–15` cave, `5` water). Supports `editionId` swaps (*Red* vs. *Blue*) with zero map duplication. |
+| **`Gates` (Object Layer)** | *Pokémon Red & Blue* (HM + Badge dual lock) | Carries `obstacleTag` (`cuttable_shrub`, `dark_cavern`, `water_channel`, `heavy_boulder`), `requiredToolId`, `requiredPermitFlag`, and `eventFlagId` so cleared trees/boulders stay gone across reloads. |
+| **`WaveAnchors` / `ArenaProfile`** | *Vampire Survivors* (stage geometry as build multiplier) | Flags map topology (`open_plane`, `horizontal_corridor`, `vertical_corridor`), hidden corner relic/pickup coordinates, and boss-chest drop bounds. |
+| **`AtmosphereZones` (Object Layer)** | *Fortnite* (*Day Sequence* + biome readability) | Triggers smooth `DaySequenceProfile` cross-fades (`fogColor`, `fogDensity`, `hemiSky`, `hemiGround`, `sunColor`, `exposure`) when crossing into twilight forests, deserts, caves, or snowy ridges. |
+| **`Warps` & `Sightlines` (Object Layer)** | *Pokémon* + *Fortnite* | Links map door transitions (`targetMap`, `spawnX/Z`, `facingRow`) and elevated landmark sightline props for orientation without map popups. |
+
+---
+
+## 6. Collision, Elevation & Headless Verification Notes
+
+1. **Corner-Catching / Sub-Pixel Jitter:** X-then-Z sliding handles flat walls well, **but diagonal movement into an internal tile seam** can snag if colliders aren't merged into larger horizontal/vertical spans (`greedy AABB merging`). Always run a **collider merge pass** on adjacent `Cliffs` tiles.
+2. **Staircases & Multi-Elevation Ramps:** Pure 2D AABBs block walking *onto* elevated plateaus. Store a `walkableHeight` surface query (`getGroundHeight(x, z)`) alongside blocking colliders, ramping smoothly across `stairs` objects so the player billboard never clips or snaps.
+3. **One-Way Ledges (*Pokémon* Route Hopping):** Add an optional `oneWayDir: 'S' | 'W' | 'E' | 'N'` property on ledge colliders — passable only when approach velocity dot product matches the ledge drop direction.
+4. **Decoupled Headless Geometry Export:** Output pure data (`{ colliders, encounterZones, warps, gates, spawnPoints }`) **separately from Three.js meshes** so a Node.js fuzz tester (mirroring `levy-street/pokemon-claude-red` from `hd2d-pokemon-research-and-architecture.md` §2.3) can verify zero soft-locks and 100% reachable warps without WebGL.
+5. **Memory & Disposal Hygiene:** Track every cloned `THREE.Material`, `BufferGeometry`, and `CanvasTexture` per loaded map so `map.dispose()` frees GPU memory cleanly on zone warps.
+
+---
+
+## 7. Known Gotchas in Starter Code (To Fix in Your Game Repo)
+
+- **Shared `waterMat` UV animation:** Calling `mat.map.offset` inside `updateWater` is currently a no-op because `waterMat` only sets solid `color: 0x1d6fa5` without a repeating pixel ripple `map` texture — attach a tileable scrolling water texture (or normal-map/shader distortion).
+- **Per-tile `texture.clone()` bloat:** Cloning `this.atlasTexture` creates a fresh GL uniform/binding per unique `gid`; prefer chunked UVs or a texture array (`DataArrayTexture` in WebGL2) for large tilesets.
+- **Shadow-map frustum tracking:** In large scrolling maps, anchor `sunLight.position` and `sunLight.target` to the player position (snapped to **shadow-texel grid increments**!) so shadows stay razor sharp without shimmering as you walk.
+

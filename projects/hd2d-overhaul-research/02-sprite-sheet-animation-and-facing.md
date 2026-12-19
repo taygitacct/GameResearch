@@ -185,3 +185,57 @@ scene.add(player);
 // Inside animate(dt) loop
 heroAnimator.update(dt, moveX, moveZ, camera);
 ```
+
+---
+
+## 4. Research Deep-Dive: Production Pitfalls & Multi-Entity Scaling
+
+> **Scope note:** Architectural research reference only for your separate HD-2D game project (no code changes made in this workspace).
+
+### 4.1 Critical Bug Trap: Shared `THREE.Texture.offset`
+In the starter `SpriteSheetAnimator`, calling `this.texture.offset.set(u, v)` mutates the **Texture object itself**.
+- **Works when:** One hero or a handful of NPCs each own their own cloned `THREE.Texture` handle.
+- **Breaks when:** Multiple NPCs or 300+ *Vampire Survivors*-style swarm enemies share the same `THREE.Texture` — every enemy snaps to the exact same walk frame and facing direction simultaneously!
+- **Research Fixes (Pick by Scale):**
+  - **< 25 unique actors (RPG Towns / NPCs):** Clone lightweight `THREE.Texture` wrappers sharing the same `source` image (cheap in Three.js r150+, still 1 draw call per mesh).
+  - **50–500+ actors (*Vampire Survivors* Swarms):** Use **`THREE.InstancedMesh` + custom `InstancedBufferAttribute` (`vec4 aUvRect` = `[uOffset, vOffset, uScale, vScale]`)** injected via `onBeforeCompile` (or `ShaderMaterial` / TSL). Updates **all 500 animations + directional rows in 1 draw call** with zero GPU texture cloning! Note: remember to mirror `aUvRect` in the custom depth shader so directional shadow silhouettes stay synced too.
+
+### 4.2 Zero-Allocation Update Loop
+Notice the starter `computeCameraRelativeRow` allocates three `new THREE.Vector3()` instances **every single frame per character**. At 60 FPS with 200 units, that produces 36,000 short-lived heap objects per second and GC micro-stutters.
+- **Research Rule:** Hoist scratch vectors (`_camForward`, `_camRight`, `_upAxis`) to module scope and compute camera basis **once per frame**, passing `(camFwdX, camFwdZ, camRightX, camRightZ)` into every sprite animator.
+
+### 4.3 Direction-Snap Hysteresis (Stopping Diagonal Flicker)
+On analog sticks or rotated cameras, walking right along a `45°` (4-dir) or `22.5°` (8-dir) boundary causes characters to rapidly strobe between two facing rows.
+- **Fix:** Add a **±5°–8° deadband hysteresis** around sector boundaries: only change `currentRow` when the movement vector crosses past the threshold *plus* the deadband buffer.
+- **Velocity Fallback:** Update facing from **intended input vector** (not post-collision clamped velocity) so characters still turn visually while pressing against a wall (*Pokémon* classic feel!).
+
+---
+
+## 5. Sprite Atlas Authoring & Pixel-Art Readability Rules
+
+1. **Extruded Cell Gutters:** Reserve a **1–2 px transparent or extruded padding border** around every sprite cell (and never place opaque pixels on the exact cell edge if scaling down). This eliminates neighbor-frame "ghost lines" during camera motion or DoF sampling.
+2. **Baseline / Foot Anchor Consistency:** Keep every frame's feet anchored on the **exact bottom pixel row** inside its cell (`y = cellHeight - 1`) so bottom-center pivoted billboards (`geometry.translate(0, height * 0.5, 0)`) never float or sink during walk bounces.
+3. **Aspect-Ratio Parity:** Match `PlaneGeometry(width, height)` aspect ratio strictly to the sprite cell (`cellW / cellH`); mismatched rectangles distort crisp pixels and create uneven texel density against terrain tiles.
+4. **JP *Blue* Silhouette Discipline:** Study how *Pokémon* JP *Blue* redrew early sprites into cleaner, more readable silhouettes — bold 1 px dark outer outlines preserve character readability across bright snow, ochre desert, and dark twilight (*Fortnite* readability pillar).
+
+---
+
+## 6. HD-2D Depth, Grass Immersion & Combat Feedback Shaders
+
+| Visual Need | Source Game Inspiration | Recommended Technique |
+| :--- | :--- | :--- |
+| **Standing in Tall Encounter Grass** | *Pokémon Red/Blue* | Render bottom 25–35% of grass tuft cards slightly in front (`+0.04` Z-bias) or mask player sprite's lower pixels via a subtle `depthTest` / soft vertical fade when inside an `Encounters` zone. |
+| **Hit-Flash / Damage Telegraph** | *Vampire Survivors* | Add a `uHitFlash` float (`0.0 → 1.0`) per instance to pulse white/crimson for `60–90 ms` on impact without swapping materials. |
+| **Invulnerability Blink** | *Vampire Survivors* / *Pokémon* | Toggle alpha discard or tint brightness cleanly at `~12 Hz` rather than standard `transparent: true` blending (avoids Z-buffer sorting glitches). |
+| **Shadow Bias & Floating Gap** | *Octopath* / HD-2D pipeline | Billboard planes cast thin shadows when `sunLight` shines parallel to the plane normal; either use **crossed/dual-angle shadow proxy quads** or slight camera-independent `normalBias` / subtle elliptical ground contact shadow decal underneath feet. |
+| **Slopes & Tilted Terrain Clipping** | `Jiaquarium/unity-URP-2.5D-lit-shader` | Apply a small camera-facing vertex depth offset (or `polygonOffset`) so tilted sprites never bisect stairs or elevated cliffs. |
+
+---
+
+## 7. Animation State Machine Extensions (Beyond Walk Cycles)
+
+To support turn-based battles (*Pokémon*) and frantic action (*Vampire Survivors*) inside the same animator contract, separate **directional locomotion** from **override states**:
+- **States:** `idle`, `walk`, `run`, `attack_lunge`, `hurt`, `cast`, `faint` (optional `customColumns` + `loop: boolean` per row or separate action atlas).
+- **One-Shot Events:** Emit deterministic frame markers (e.g., `onFrame(2) => spawnProjectile()` or `playFootstepSfx()`) so audio and hitboxes stay synced with pixel keyframes at variable FPS.
+- **Shadow Sync Verification:** Whenever using `ShaderMaterial` or `onBeforeCompile` for hit-flashes, UV offsets, or procedural squash-and-stretch, mirror the exact vertex/UV transform in `mesh.customDepthMaterial` (or use `onBeforeCompile` on `MeshDepthMaterial`) so shadows never lag behind animated limbs.
+
